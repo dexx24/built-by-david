@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import HeaderLogo from "@/public/Timeless_Collection_transparent.png";
-import FooterLogo from "@/public/Timeless_Collection_light.png";
+import HeaderLogo from "@/public/Nomade_Wears_Logo.png";
+import FooterLogo from "@/public/nomade_wears_light_transparent.png";
 
 interface Props {
   className?: string;
@@ -35,7 +35,7 @@ export default function Logo({
         // Footer: fills its column up to a moderate maximum (320px, 384px, 448px).
         className={
           isHeader
-            ? "h-16 w-auto max-w-[45vw] object-contain sm:h-16 sm:max-w-none md:h-20 lg:h-24"
+            ? "h-14 w-auto max-w-[45vw] object-contain sm:h-16 sm:max-w-none md:h-16 lg:h-20"
             : "h-auto w-full max-w-xs sm:max-w-sm md:max-w-md"
         }
       />
