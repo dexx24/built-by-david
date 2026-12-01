@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import HeaderLogo from "@/public/Nomade_Wears_Logo.png";
-import FooterLogo from "@/public/nomade_wears_light_transparent.png";
+import HeaderLogo from "@/public/shop_by_ruka_logo_dark.png";
+import FooterLogo from "@/public/TS_Fashion_Brand_Logo.png";
 
 interface Props {
   className?: string;
