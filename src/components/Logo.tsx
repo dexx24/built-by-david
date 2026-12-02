@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import HeaderLogo from "@/public/shop_by_ruka_logo_dark.png";
-import FooterLogo from "@/public/TS_Fashion_Brand_Logo.png";
+import HeaderLogo from "@/public/styled_by_wicked_logo.png";
+import FooterLogo from "@/public/styled_by_wicked_logo.png";
 
 interface Props {
   className?: string;
@@ -35,7 +35,7 @@ export default function Logo({
         // Footer: fills its column up to a moderate maximum (320px, 384px, 448px).
         className={
           isHeader
-            ? "h-14 w-auto max-w-[45vw] object-contain sm:h-16 sm:max-w-none md:h-16 lg:h-20"
+            ? "h-10 w-auto max-w-[45vw] object-contain sm:h-16 sm:max-w-none md:h-16 lg:h-14"
             : "h-auto w-full max-w-xs sm:max-w-sm md:max-w-md"
         }
       />

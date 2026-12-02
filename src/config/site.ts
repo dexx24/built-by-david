@@ -9,7 +9,7 @@ export const PLACEHOLDER_PREFIX = 'REPLACE_';
 export const isPlaceholder = (value: string) => value.startsWith(PLACEHOLDER_PREFIX);
 
 export const siteConfig = {
-  name: 'Shopbyruka',
+  name: 'Styled by Wicked', // e.g. 'My Store'
 
   contact: {
     phone: '+2349029955629', // e.g. '+234 800 000 0000'

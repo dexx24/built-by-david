@@ -72,9 +72,9 @@ export default function Footer() {
           </nav>
         </div>
 
-        <Logo location="footer" className="mt-20 block" />
+        {/* <Logo location="footer" className="mt-20 block" /> */}
 
-        <p className="py-8 text-xs">
+        <p className="py-8 mt-20 text-xs">
           &copy; {new Date().getFullYear()} {siteConfig.name}. All rights
           reserved.
         </p>
