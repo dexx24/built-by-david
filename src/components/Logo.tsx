@@ -35,7 +35,7 @@ export default function Logo({
         // Footer: fills its column up to a moderate maximum (320px, 384px, 448px).
         className={
           isHeader
-            ? "h-8 w-auto max-w-[45vw] object-contain sm:h-16 sm:max-w-none md:h-9 lg:h-12"
+            ? "h-8 w-auto max-w-[45vw] object-contain sm:h-8 sm:max-w-none md:h-9 lg:h-10"
             : "h-auto w-full max-w-xs sm:max-w-sm md:max-w-md"
         }
       />
