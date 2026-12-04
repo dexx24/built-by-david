@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import HeaderLogo from "@/public/styled_by_wicked_logo.png";
-import FooterLogo from "@/public/styled_by_wicked_logo.png";
+import HeaderLogo from "@/public/abby_finds_logo_transparent.png";
+import FooterLogo from "@/public/abby_finds_logo_light.png";
 
 interface Props {
   className?: string;
@@ -35,7 +35,7 @@ export default function Logo({
         // Footer: fills its column up to a moderate maximum (320px, 384px, 448px).
         className={
           isHeader
-            ? "h-8 w-auto max-w-[45vw] object-contain sm:h-8 sm:max-w-none md:h-9 lg:h-10"
+            ? "h-16 w-auto max-w-[45vw] object-contain sm:h-16 sm:max-w-none md:h-20 lg:h-26"
             : "h-auto w-full max-w-xs sm:max-w-sm md:max-w-md"
         }
       />
